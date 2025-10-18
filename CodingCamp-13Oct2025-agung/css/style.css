@@ -1,0 +1,29 @@
+body {
+    justify-items: center;
+    height: 100vh;
+    align-content: center;
+
+/* Styling untuk setiap item di dalam list */
+#task-list li {
+    display: flex; /* Membuat konten di dalamnya sejajar */
+    justify-content: space-between; /* Mendorong konten ke sisi berlawanan */
+    align-items: center; /* Menengahkan secara vertikal */
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Styling untuk tombol hapus */
+.delete-btn {
+    background-color: #e74c3c; /* Warna merah */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.2s; /* Efek hover halus */
+}
+
+.delete-btn:hover {
+    background-color: #c0392b; /* Warna merah lebih gelap saat di-hover */
+}
+}
